@@ -150,7 +150,7 @@ We have now learned how to access and create services, so here's where the **"Ma
 
 > **Export Services:**
 
->> As the tittle suggests, lets you **Export** service descriptions locally, to your machine.
+>> As the title suggests, lets you **Export** service descriptions locally, to your machine.
 
 
 #### *With these in mind we conclude the manual. We hope that from now on, you will be able to unlock the full potential of our platform, to use in everyone’s best insterest!*
