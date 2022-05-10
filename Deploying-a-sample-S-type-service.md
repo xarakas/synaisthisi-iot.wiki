@@ -121,4 +121,4 @@ Well, the *"seconds"* part is actually configurable...
 You can now proceed to our next wiki, [Deploying an SPA Micro-service for face detection][2].
 
 [1]: https://github.com/padelt/temper-python
-[2]: https://bitbucket.org/synaisthisiusers/synaisthisi-container-users/wiki/Deploying%20an%20SPA%20Micro-service
+[2]: https://github.com/xarakas/synaisthisi-iot/wiki/Deploying-an-SPA-Micro-service
