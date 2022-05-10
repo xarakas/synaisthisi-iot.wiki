@@ -176,4 +176,4 @@ URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7389026&isnumber=73
 [3]: http://localhost/ "SYNAISTHISI home"
 [4]: http://localhost/signup "Register page"
 [5]: http://localhost/signin "Login page"
-[6]: https://bitbucket.org/synaisthisiusers/synaisthisi-container-users/wiki/Deploying%20a%20sample%20S-type%20service
+[6]: https://github.com/xarakas/synaisthisi-iot/wiki/Deploying-a-sample-S-type-service
