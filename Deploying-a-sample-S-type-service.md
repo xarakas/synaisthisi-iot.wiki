@@ -33,7 +33,7 @@ There, you should create the following 4 topics, exactly as described:
 *When you are finished, the **Topics** menu should look like:*
 
 
-> ![Topics menu] (https://github.com/xarakas/synaisthisi-iot/blob/a5968e9f8281209df442042ab1ccf870b0040028/Wiki-pages/topics%20menu.png)
+![Topics menu] (https://github.com/xarakas/synaisthisi-iot/blob/a5968e9f8281209df442042ab1ccf870b0040028/Wiki-pages/topics%20menu.png)
 
 
 ## **Next up...**
